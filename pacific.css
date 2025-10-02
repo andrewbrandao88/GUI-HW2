@@ -1,0 +1,171 @@
+header, hgroup, nav, footer, figure, figcaption, aside, section, article {
+	display: block;
+}
+
+/*header{
+background-image: url(sunset.jpg);
+background-repeat: no-repeat;
+background-position: right;  
+background-color: #000033;
+color: white;
+}*/
+
+body {
+	/*background-color: ;*/
+	background-image: url("ptrbackground.jpg");
+	background-repeat: repeat-x;         /* repeat only horizontally */
+	background-size: auto 85%;         /* set the vertical size */
+	background-position: top center;     /* place it at the top */
+	background-color: #00569f;
+
+	
+	color: #666666;
+	font-family: Arial, Helvetica, sans-serif;
+}
+
+/*#wrapper{
+	width: 80%;
+	min-width: 600px;;
+	margin-left: auto;
+	margin-right: auto;
+	margin: auto;
+	background-color: white;
+
+	/*overflow: auto;   /* contain floats
+}*/
+
+#wrapper { /*without using a grid,
+	the nav bar does not extend all the way down*/
+    display: grid;
+    grid-template-columns: 200px 1fr;   /* 200px nav, rest for content */
+    grid-template-rows: auto 1fr; /* header, main */
+    grid-template-areas: /*Lists sections for format*/
+        "header header"	/*2 columns 3 rows*/
+        "nav content"
+        "nav footer";
+    width: 80%;
+    min-width: 600px;
+	max-width: 1200px;
+    margin: 0 auto;
+    background-color: white;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2); /*just extra stuff*/
+}
+
+/*header{
+background-image: url(sunset.jpg);
+background-repeat: no-repeat;
+background-position: right;  
+background-color: #000033;
+color: white;
+}*/
+
+/* Place items into grid areas */
+header {
+    grid-area: header; /* Puts it in the grid area*/
+    background-color: #000033;
+	background-image: url(sunset.jpg);
+	background-repeat: no-repeat;
+	background-position: right; 	
+    color: white;
+    text-align: left;
+}
+nav {
+    grid-area: nav; /*puts it in the nav area of the grid*/
+    background-color: skyblue;
+	text-align: left;
+    /*padding: 15px;*/
+	
+}
+
+#content {
+    grid-area: content;
+    padding: 20px;
+}
+
+footer {
+    grid-area: footer; /*puts it in the footer area of the grid*/
+    background-color: transparent;
+    text-align: left;
+    padding: 15px;
+    font-size: 0.8em;
+}
+
+
+/*nav{
+	background-color: lightblue;
+	width: 200px;
+    float: left;
+	min-height: auto;
+	height: 100%;
+	padding: 15px;
+}*/
+
+/*#content {
+	background: white;
+
+	margin-left: 200px;  /* same as nav width
+  	padding: 15px;
+  	overflow: auto;      /* clears floats so wrapper grows 
+	
+}*/
+
+#content img {
+	display:inline;
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 15px;
+
+	float: left;       /* pushes image to the left */
+    margin: 0 20px 20px 0; /* adds spacing: top right bottom left */
+}
+
+
+#content ul { /*to make the bullet points marker.gif*/
+    list-style-image: url("marker.gif");
+    margin-left: 20px;
+    padding-left: 20px;
+}
+
+nav ul {
+	font-size: 1.2em;
+	list-style-type: none; /*remove bullet points*/
+	padding-left: 15px;
+}
+
+nav li a{ /*make the navigation bar links bold and black*/
+	color:black;
+	font-weight: bold;
+}
+
+nav ul a{
+	font-size: 1.2em;
+	text-decoration: none; /*remove undelines*/
+	text-align: left;
+}
+
+/*nav a:visited {
+	color: #344873;
+}*/
+
+nav a:hover {
+	color: #FFFFFF;
+}
+h1 {
+	margin-bottom: 0;
+	padding: 10px;
+}
+h2 {
+	color: #3399CC;
+}
+h1,
+h2 {
+	font-family: Georgia, "Times New Roman", serif;
+}
+#contact {
+	font-size: 90%;
+}
+
+.resort{
+	color: #3399CC;
+	font-weight: bold;
+}
